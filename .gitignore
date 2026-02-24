@@ -1,0 +1,4 @@
+scripts/output/
+node_modules/
+auth.json
+*.png

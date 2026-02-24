@@ -1,0 +1,22 @@
+{
+  "name": "page-clone-brief",
+  "version": "1.0.0",
+  "description": "Extract comprehensive design tokens, layout architecture, component catalogs, navigation, content, and data schemas from any website — produces a full Page Clone Brief JSON that gives Claude everything needed to rebuild a page from scratch. Supports authenticated pages via saved browser sessions.",
+  "author": {
+    "name": "Aryan Patel",
+    "github": "AryanXPatel"
+  },
+  "homepage": "https://github.com/AryanXPatel/page-clone-brief",
+  "repository": "https://github.com/AryanXPatel/page-clone-brief",
+  "license": "MIT",
+  "keywords": [
+    "design-tokens",
+    "website-cloning",
+    "design-system",
+    "page-extraction",
+    "playwright",
+    "reverse-engineering",
+    "brand-audit",
+    "ui-cloning"
+  ]
+}
